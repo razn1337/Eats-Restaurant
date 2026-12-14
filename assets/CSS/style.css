@@ -5,10 +5,6 @@
 html {
   font-size: 24px;
   --color-primary: #ff4d00;
-  --fw-regular: 400;
-  --fw-medium: 500;
-  --fw-bold: 700;
-  --fw-semibold: 600;
 }
 
 body {
@@ -22,16 +18,12 @@ body {
 }
 
 h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+h2 {
   font-weight: bold;
 }
 
 p {
-  font-weight: medium;
+  font-weight: 500;
 }
 
 a {
@@ -45,7 +37,6 @@ a {
   font-size: 0.667rem;
 
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
@@ -92,11 +83,11 @@ a {
   font-family: poppins, sans-serif;
   font-size: 2.417rem;
   line-height: 80px;
-  /* max-width: 20ch; */
 }
 
 .hero-label {
   font-weight: bold;
+  padding-top: 15px;
 }
 
 .hero-text {
@@ -105,12 +96,11 @@ a {
 
 /* hero-buttons */
 .hero-buttons {
-  margin: 30px 0 0;
+  margin: 30px 0;
   display: flex;
-  flex-direction: row;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 2.5rem;
+  gap: 1rem 2.5rem;
 }
 
 .hero-btn {
@@ -120,6 +110,8 @@ a {
   color: white;
   border-radius: 999px;
   padding: 16px;
+  width: 236px;
+  height: 64px;
   text-align: center;
 }
 
@@ -136,7 +128,6 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  flex-wrap: wrap;
   gap: 3.3rem;
 }
 
@@ -152,14 +143,12 @@ a {
   width: 100%;
 
   display: flex;
-  flex-direction: row;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
   flex-wrap: wrap;
 }
 
-.step-info,
-.step-info-first {
+.step-info {
   max-width: 600px;
 }
 
@@ -188,9 +177,8 @@ a {
   margin-bottom: 25px;
 
   display: flex;
-  flex-direction: row;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
   flex-wrap: wrap-reverse;
 }
 
@@ -238,7 +226,6 @@ a {
 .store-buttons {
   margin: 30px 0 0;
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
   justify-content: center;
   gap: 16px;
@@ -264,7 +251,6 @@ a {
 
 footer {
   min-height: 156px;
-  height: 100%;
   font-size: 0.667rem;
 
   display: flex;
@@ -272,9 +258,7 @@ footer {
 
 footer div {
   display: flex;
-  flex-direction: row;
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  padding: 0 24px;
 }
