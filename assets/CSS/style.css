@@ -195,18 +195,19 @@ a {
 }
 
 /* order */
-
-.order {
+.background-order {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
     url(../images/bg2.jpg);
   background-size: cover;
   background-position: center;
   min-height: 516px;
-  height: 100%;
   text-align: center;
-  padding: 0 25px;
+  
+  display: flex;
+}
 
+.order {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -214,12 +215,12 @@ a {
   gap: 1rem;
 }
 
-.order h1 {
+.order-title {
   color: white;
   font-size: 1.667rem;
 }
 
-.order p {
+.order-description {
   color: white;
   font-weight: 500;
 }
@@ -238,8 +239,8 @@ a {
   margin: 30px 0 0;
   display: flex;
   flex-direction: row;
-  flex-wrap: nowrap;
-  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 16px;
 }
 
@@ -264,13 +265,9 @@ a {
 footer {
   min-height: 156px;
   height: 100%;
-  min-width: 320px;
-  width: 100%;
   font-size: 0.667rem;
 
   display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 footer div {
@@ -279,7 +276,5 @@ footer div {
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  min-width: 320px;
-  max-width: 1200px;
   padding: 0 24px;
 }
