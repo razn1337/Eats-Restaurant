@@ -21,30 +21,28 @@ body {
   padding: 0 20px 0;
 }
 
-
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
-  font-weight: var(--fw-bold);
+  font-weight: bold;
 }
 
 p {
-  font-weight: var(--fw-medium);
+  font-weight: medium;
 }
 
 a {
   text-decoration: none;
-  font-weight: var(--fw-semibold);
+  font-weight: 600;
   color: black;
 }
 
 .navigation {
   min-height: 156px;
   font-size: 0.667rem;
-
 
   display: flex;
   flex-direction: row;
@@ -55,16 +53,12 @@ a {
 }
 
 .nav-right {
-  height: 48px;
+  padding: 15px;
+
   min-width: 300px;
   width: 580px;
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
-
-  padding: 15px;
 }
 
 .home-nav {
@@ -74,37 +68,39 @@ a {
 /* section-a */
 
 .section-a {
-  text-align: center;
   min-height: 619px;
-  width: 100%;
-
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url(../images/bg1.jpg);
   background-size: cover;
   background-position: center;
-  padding: 75px 24px 0px;
   color: white;
 
+  display: flex;
+  align-items: center;
+}
+
+.a-container {
+  text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1rem;
 }
 
-.section-a h1 {
+.a-title {
   font-family: poppins, sans-serif;
   font-size: 2.417rem;
   line-height: 80px;
-  max-width: 20ch;
+  /* max-width: 20ch; */
 }
 
 .section-a-first {
-  font-weight: var(--fw-bold);
+  font-weight: bold;
 }
 
 .section-a-second {
-  font-weight: var(--fw-medium);
+  font-weight: 500;
 }
 
 /* section-a-btn */
@@ -112,19 +108,18 @@ a {
   margin: 30px 0 0;
   display: flex;
   flex-direction: row;
-  flex-wrap: nowrap;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 2.5rem;
 }
 
-.section-a a {
-  display: inline-flex;
+.a-btn {
+  display: flex;
   align-items: center;
   justify-content: center;
-  min-width: 236px;
-  min-height: 64px;
   color: white;
   border-radius: 999px;
-  padding: 16px 0;
+  padding: 16px;
   text-align: center;
 }
 
@@ -147,7 +142,7 @@ a {
 .section-b-h1 {
   font-size: 1.833rem;
   font-family: Poppins, sans-serif;
-  font-weight: var(--fw-semibold);
+  font-weight: 600;
   text-align: center;
   margin-top: 55px;
 }
@@ -166,14 +161,11 @@ a {
 
 .section-b-photo {
   max-width: 250px;
-  max-height: 506.97210693359375px; 
+  max-height: 506.97210693359375px;
   min-width: 125px;
   min-height: 253px;
   width: 100%;
   height: 100%;
-
-  
-
 }
 
 .instruction,
@@ -183,27 +175,26 @@ a {
 
 .instruction-p-first {
   color: var(--color-primary);
-  font-weight: var(--fw-bold);
+  font-weight: bold;
   line-height: 36px;
 }
 
 .instruction-p-second {
   font-size: 1.667rem;
-  font-weight: var(--fw-bold);
+  font-weight: bold;
   line-height: 57px;
   max-width: 27ch;
 }
 
 .instruction-p-third {
   color: #737373;
-  font-weight: var(--fw-medium);
+  font-weight: 500;
   line-height: 38px;
   max-width: 30ch;
 }
 
-
 .section-b-b {
-   max-width: 1200px;
+  max-width: 1200px;
   min-width: 320px;
   width: 100%;
   padding: 0 24px;
@@ -218,10 +209,12 @@ a {
 /* section-c */
 
 .section-c {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),  url(../images/bg2.jpg);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url(../images/bg2.jpg);
   background-size: cover;
   background-position: center;
-  min-height: 516px; 
+  min-height: 516px;
   height: 100%;
   text-align: center;
   padding: 0 25px;
@@ -240,13 +233,13 @@ a {
 
 .section-c p {
   color: white;
-  font-weight: var(--fw-medium);
+  font-weight: 500;
 }
 
 .playstore-btn,
 .appstore-btn {
   color: white;
-  
+
   display: flex;
   align-items: center;
   justify-content: center;
@@ -260,7 +253,6 @@ a {
   flex-wrap: nowrap;
   align-items: center;
   gap: 16px;
-  
 }
 
 .playstore-btn {
@@ -269,7 +261,6 @@ a {
   width: 142px;
   border-radius: 15px;
   font-size: 0.667rem;
-  
 }
 
 .appstore-btn {
@@ -283,7 +274,7 @@ a {
 /* footer */
 
 footer {
-   min-height: 156px;
+  min-height: 156px;
   height: 100%;
   min-width: 320px;
   width: 100%;
